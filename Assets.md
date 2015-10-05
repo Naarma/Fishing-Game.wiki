@@ -8,7 +8,7 @@ Sky-box
 
 Hand + Fishing pole
 
-Hook + Lures
+Lure + Baits
 
 Fish-able objects
 * Fish
