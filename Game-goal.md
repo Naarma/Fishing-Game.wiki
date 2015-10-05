@@ -1,1 +1,1 @@
-ASD
+Game's goal is to catch fish and sell them by the end of the game to gain wealth.
