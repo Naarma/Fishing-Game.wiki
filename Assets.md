@@ -3,8 +3,7 @@ Environment
 * Bushes
 * Rocks
 * Grass
-
-Sky-box
+* Sky-box
 
 Hand + Fishing pole
 
