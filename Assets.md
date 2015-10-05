@@ -14,3 +14,5 @@ Fish-able objects
 * Fish
 * Boot
 * Jewelry?
+
+Scripts
