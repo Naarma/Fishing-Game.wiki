@@ -6,7 +6,9 @@ Environment
 
 Sky-box
 
-Fishing pole
+Hand + Fishing pole
+
+Lures, Hook
 
 Fish-able objects
 * Fish
